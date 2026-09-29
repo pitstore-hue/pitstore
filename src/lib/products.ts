@@ -13,13 +13,15 @@ import cuboLedGallery02 from "@/assets/cubo-led-gallery-02.png";
 import cuboLedGallery03 from "@/assets/cubo-led-gallery-03.png";
 import cuboLedGallery04 from "@/assets/cubo-led-gallery-04.png";
 
-import flameDiffuserRef from "@/assets/flame-diffuser-ref.png";
-import flameDiffuserNero from "@/assets/flame-diffuser-nero.png";
-import flameDiffuserBianco from "@/assets/flame-diffuser-bianco.png";
-import flameDiffuserGallery01 from "@/assets/flame-diffuser-gallery-01.png";
-import flameDiffuserGallery02 from "@/assets/flame-diffuser-gallery-02.png";
-import flameDiffuserGallery03 from "@/assets/flame-diffuser-gallery-03.png";
-import flameDiffuserGallery04 from "@/assets/flame-diffuser-gallery-04.png";
+import cavoCover from "@/assets/cavo-4in1-cover.png";
+import cavoVarNero from "@/assets/cavo-4in1-var-nero.png";
+import cavoVarBlu from "@/assets/cavo-4in1-var-blu.png";
+import cavoVarVerde from "@/assets/cavo-4in1-var-verde.png";
+import cavoVarViola from "@/assets/cavo-4in1-var-viola.png";
+import cavoGallery01 from "@/assets/cavo-4in1-gallery-01.png";
+import cavoGallery02 from "@/assets/cavo-4in1-gallery-02.png";
+import cavoGallery03 from "@/assets/cavo-4in1-gallery-03.png";
+import cavoGallery04 from "@/assets/cavo-4in1-gallery-04.png";
 
 export type Variant = {
   id: string;
@@ -48,6 +50,8 @@ export type Product = {
   variantLabel?: string;
   variants?: Variant[];
   soon?: boolean;
+  /** Video mostrato come overlay SOLO nella pagina del prodotto (es. /videos/nome-file.mp4 in /public), indipendente dalla variante scelta. */
+  video?: string;
   /** Finestra di consegna stimata (in giorni da oggi), es. { min: 7, max: 11 }. */
   deliveryDays?: { min: number; max: number };
 };
@@ -81,6 +85,34 @@ export const products: Product[] = [
         note: "Risparmi 8,00 €",
         image: proiettoreVar3pz,
       },
+    ],
+  },
+  {
+    slug: "cavo-dati-4-in-1-portachiavi",
+    name: "Cavo Dati 4 in 1 con Display Digitale",
+    price: 9.99,
+    image: cavoCover,
+    video: "/videos/cavo-dati-4-in-1.mp4",
+    gallery: [cavoGallery01, cavoGallery02, cavoGallery03, cavoGallery04],
+    category: "Cavi",
+    tagline: "Cavo 4 in 1 a portachiavi con display digitale, ricarica rapida fino a 65W",
+    description:
+      "Cavo dati 4 in 1 compatto in formato portachiavi: lo porti sempre con te e ricarichi qualsiasi dispositivo, dallo smartphone al tablet fino al portatile. Ricarica rapida fino a 65W (fino a 27W per iPhone), trasferimento dati, display digitale che mostra la potenza di ricarica in tempo reale e treccia in nylon resistente. Include una porta USB-C femmina integrata per riporre il connettore in modo sicuro.",
+    specs: [
+      "4 in 1: più connettori in un solo cavo",
+      "Ricarica rapida 65W + 27W",
+      "Ricarica e trasferimento dati",
+      "Display digitale con indicazione della potenza",
+      "Treccia in nylon resistente, formato portachiavi",
+      "Porta USB-C femmina integrata per uno stoccaggio sicuro",
+    ],
+    badge: "Novità",
+    variantLabel: "Colore",
+    variants: [
+      { id: "nero", label: "Nero", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarNero },
+      { id: "blu", label: "Blu", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarBlu },
+      { id: "verde", label: "Verde", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarVerde },
+      { id: "viola", label: "Viola", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarViola },
     ],
   },
   {
@@ -121,36 +153,6 @@ export const products: Product[] = [
         image: cuboLedVarKit,
         video: "/videos/cubo-led-kit-fai-da-te.mp4",
       },
-    ],
-  },
-  {
-    slug: "diffusore-effetto-fiamma",
-    name: "Diffusore Aromi Effetto Fiamma",
-    price: 34.99,
-    image: flameDiffuserRef,
-    gallery: [
-      flameDiffuserGallery01,
-      flameDiffuserGallery02,
-      flameDiffuserGallery03,
-      flameDiffuserGallery04,
-    ],
-    category: "Diffusori",
-    tagline: "Vapore illuminato che simula una fiamma viva, senza fuoco reale",
-    description:
-      "Diffusore di aromi con effetto fiamma realistico a 7 colori: un vapore illuminato da LED che crea l'illusione di un fuoco che danza, senza calore né rischio. Serbatoio da 120ML per fino a 5 ore di funzionamento continuo, 3 timer preimpostati (1H/3H/5H) e funzionamento ultra silenzioso (fino a 30dB) per non disturbare il sonno. Perfetto come lampada d'atmosfera da comodino, scrivania o soggiorno.",
-    specs: [
-      "Effetto fiamma a 7 colori tramite luce LED",
-      "Serbatoio 120ML, fino a 5 ore di autonomia",
-      "3 timer preimpostati: 1H, 3H, 5H",
-      "Funzionamento ultra silenzioso, fino a 30dB, spegnimento automatico",
-      "Nessun fuoco reale: sicuro anche vicino a tessuti e bambini",
-      "Ottima idea regalo per chi ama gli oggetti d'atmosfera",
-    ],
-    badge: "Novità",
-    variantLabel: "Colore",
-    variants: [
-      { id: "nero", label: "Nero", price: 34.99, oldPrice: 43.99, note: "Risparmi 9,00 €", image: flameDiffuserNero },
-      { id: "bianco", label: "Bianco", price: 36.99, oldPrice: 47.99, note: "Risparmi 11,00 €", image: flameDiffuserBianco },
     ],
   },
 ];

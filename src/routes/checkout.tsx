@@ -533,11 +533,18 @@ function Checkout() {
       {
         body: {
           numero_ordine: res.numero_ordine,
-          items: items.map((i) => ({
-            name: i.product.name,
-            price: Math.round(i.unitPrice * 100), // in centesimi
-            quantity: i.qty,
-          })),
+          items: [
+            ...items.map((i) => ({
+              name: i.product.name,
+              price: Math.round(i.unitPrice * 100), // in centesimi
+              quantity: i.qty,
+            })),
+            // La spedizione (1,99 € sotto i 40 €) va inviata a Stripe come riga a parte,
+            // altrimenti il cliente paga meno del totale mostrato nel checkout.
+            ...(shipping > 0
+              ? [{ name: "Spedizione", price: Math.round(shipping * 100), quantity: 1 }]
+              : []),
+          ],
         },
       },
     );

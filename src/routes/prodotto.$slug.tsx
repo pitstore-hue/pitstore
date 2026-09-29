@@ -45,6 +45,16 @@ function ProductPage() {
   // Galleria = foto principale + foto extra, NON legate a nessuna variante.
   const gallery = [product.image, ...(product.gallery ?? [])];
 
+  // Video attivo: sulla variante usa il video della variante (se c'è); sulla galleria
+  // usa il video del prodotto, ma SOLO sulla prima immagine (quella che si vede
+  // entrando nella pagina). Nelle altre foto e nelle varianti senza video: nessun overlay.
+  const activeVideo =
+    imageMode === "variant"
+      ? selectedVariant?.video
+      : galleryIndex === 0
+        ? product.video
+        : undefined;
+
   const displayImage =
     imageMode === "variant" && selectedVariant?.image
       ? selectedVariant.image
@@ -59,6 +69,7 @@ function ProductPage() {
       setVideoPlaying(false);
       return;
     }
+    setVideoPlaying(false);
     setGalleryIndex((i) => (i + dir + gallery.length) % gallery.length);
   };
 
@@ -97,10 +108,10 @@ function ProductPage() {
             </Link>
 
             <div className="group/image relative aspect-square overflow-hidden rounded-3xl bg-secondary">
-              {imageMode === "variant" && selectedVariant?.video && videoPlaying ? (
+              {activeVideo && videoPlaying ? (
                 <video
-                  key={selectedVariant.id}
-                  src={selectedVariant.video}
+                  key={activeVideo + (selectedVariant?.id ?? "")}
+                  src={activeVideo}
                   controls
                   controlsList="nofullscreen"
                   disablePictureInPicture
@@ -144,7 +155,7 @@ function ProductPage() {
               {/* Bottone play centrale, sotto le frecce (z-10 < z-20) cosi ai lati
                   restano sempre cliccabili. Visibile solo quando la variante ha un video
                   e non e ancora in riproduzione: si riparte sempre da capo. */}
-              {imageMode === "variant" && selectedVariant?.video && !videoPlaying && (
+              {activeVideo && !videoPlaying && (
                 <button
                   type="button"
                   aria-label="Guarda il video del prodotto"
