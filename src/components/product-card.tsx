@@ -64,7 +64,7 @@ export function ProductCard({
 
   return (
     <article className="surface-card group flex h-full flex-col overflow-hidden">
-      <div className="group/image relative aspect-square overflow-hidden rounded-t-2xl bg-secondary">
+      <div className="group/image relative aspect-square overflow-hidden rounded-t-2xl border-b border-border bg-secondary">
         <Link
           to="/prodotto/$slug"
           params={{ slug: product.slug }}

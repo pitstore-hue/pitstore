@@ -9,14 +9,14 @@ import { sendContactMessage } from "@/lib/contact.functions";
 export const Route = createFileRoute("/contatti")({
   head: () => ({
     meta: [
-      { title: "Contatti — PitStore lampade da comodino" },
+      { title: "Contatti — PitStore" },
       {
         name: "description",
         content:
-          "Scrivici per consigli sull'illuminazione, ordini, spedizioni o resi. Rispondiamo entro 24 ore lavorative.",
+          "Scrivici per domande su prodotti, ordini, spedizioni o resi. Rispondiamo entro 24 ore lavorative.",
       },
       { property: "og:title", content: "Contatti — PitStore" },
-      { property: "og:description", content: "Assistenza e consulenza sulle lampade da PitStore." },
+      { property: "og:description", content: "Assistenza clienti PitStore: ordini, spedizioni e resi." },
     ],
   }),
   component: Contatti,
@@ -37,7 +37,7 @@ function Contatti() {
     <div className="container-page py-14">
       <h1 className="text-4xl">Contatti</h1>
       <p className="mt-2 max-w-lg text-muted-foreground">
-        Domande su un modello, un ordine o una spedizione?
+        Domande su un prodotto, un ordine o una spedizione?
         <br /> 
         Rispondiamo il più presto possibile.
       </p>

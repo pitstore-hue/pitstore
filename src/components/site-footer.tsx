@@ -470,15 +470,15 @@ export function SiteFooter() {
   const [showTermini, setShowTermini] = useState(false);
 
   return (
-    <footer className="mt-24 border-t border-border/60 py-12">
+    <footer className="mt-24 border-t border-border/60 bg-secondary/60 py-12">
       <div className="container-page flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div>
           <p className="font-display text-lg">
             PitStore<span className="text-primary">.</span>
           </p>
           <p className="mt-1 text-sm text-muted-foreground">
-            Lampade LED per rendere ogni sera più calda, accogliente e
-            piena di atmosfera.
+            Idee smart e prodotti curiosi a piccoli prezzi,
+            spediti direttamente a casa tua.
           </p>
         </div>
         <nav className="flex flex-wrap gap-6 text-sm text-primary">
@@ -511,7 +511,7 @@ export function SiteFooter() {
           </a>
         </p>
         <p className="text-xs">
-          © {new Date().getFullYear()} PitStore — Spedizione gratuita da 40€. Reso entro 14 giorni.
+          © {new Date().getFullYear()} PitStore — Spedizione gratuita da 25€. Reso entro 14 giorni.
         </p>
       </div>
 

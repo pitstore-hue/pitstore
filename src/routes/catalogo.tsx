@@ -10,7 +10,7 @@ export const Route = createFileRoute("/catalogo")({
       {
         name: "description",
         content:
-          "Il catalogo PitStore: proiettore USB effetto cielo stellato, cornici luminose Dragon Ball e altri prodotti.",
+          "Il catalogo PitStore: occhiali da lettura anti-luce blu, spray orale alla frutta, dentifricio sbiancante e altri prodotti.",
       },
       { property: "og:title", content: "Catalogo — PitStore" },
       {
@@ -36,7 +36,7 @@ function Catalogo() {
     <div className="container-page py-14">
       <h1 className="text-4xl">Catalogo</h1>
       <p className="mt-2 max-w-lg text-muted-foreground">
-        I prodotti selezionati per la luce della notte. Scegli la variante che preferisci
+        I nostri prodotti selezionati. Scegli la variante che preferisci
         direttamente dalla scheda.
       </p>
 

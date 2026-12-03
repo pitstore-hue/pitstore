@@ -1,27 +1,18 @@
-import proiettoreAsset from "@/assets/proiettore-cielo-stellato.png";
-import proiettoreVar3pz from "@/assets/proiettore-var-3pz.png";
-import proiettoreGallery01 from "@/assets/proiettore-gallery-01.png";
-import proiettoreGallery02 from "@/assets/proiettore-gallery-02.png";
-import proiettoreGallery03 from "@/assets/proiettore-gallery-03.png";
-import proiettoreGallery04 from "@/assets/proiettore-gallery-04.png";
+import occhialiCover from "@/assets/occhiali-cover.png";
+import occhialiVarArgento from "@/assets/occhiali-var-argento.png";
+import occhialiGallery01 from "@/assets/occhiali-gallery-01.png";
+import occhialiGallery02 from "@/assets/occhiali-gallery-02.png";
+import occhialiGallery03 from "@/assets/occhiali-gallery-03.png";
 
-import cuboLedCover from "@/assets/cubo-led-cover.png";
-import cuboLedVarAssemblato from "@/assets/cubo-led-var-assemblato.png";
-import cuboLedVarKit from "@/assets/cubo-led-var-kit.png";
-import cuboLedGallery01 from "@/assets/cubo-led-gallery-01.png";
-import cuboLedGallery02 from "@/assets/cubo-led-gallery-02.png";
-import cuboLedGallery03 from "@/assets/cubo-led-gallery-03.png";
-import cuboLedGallery04 from "@/assets/cubo-led-gallery-04.png";
+import sprayCover from "@/assets/spray-orale-cover.png";
+import sprayGallery01 from "@/assets/spray-orale-gallery-01.png";
+import sprayGallery02 from "@/assets/spray-orale-gallery-02.png";
+import sprayGallery03 from "@/assets/spray-orale-gallery-03.png";
 
-import cavoCover from "@/assets/cavo-4in1-cover.png";
-import cavoVarNero from "@/assets/cavo-4in1-var-nero.png";
-import cavoVarBlu from "@/assets/cavo-4in1-var-blu.png";
-import cavoVarVerde from "@/assets/cavo-4in1-var-verde.png";
-import cavoVarViola from "@/assets/cavo-4in1-var-viola.png";
-import cavoGallery01 from "@/assets/cavo-4in1-gallery-01.png";
-import cavoGallery02 from "@/assets/cavo-4in1-gallery-02.png";
-import cavoGallery03 from "@/assets/cavo-4in1-gallery-03.png";
-import cavoGallery04 from "@/assets/cavo-4in1-gallery-04.png";
+import dentifricioCover from "@/assets/dentifricio-viola-cover.png";
+import dentifricioGallery01 from "@/assets/dentifricio-viola-gallery-01.png";
+import dentifricioGallery02 from "@/assets/dentifricio-viola-gallery-02.png";
+import dentifricioGallery03 from "@/assets/dentifricio-viola-gallery-03.png";
 
 export type Variant = {
   id: string;
@@ -58,100 +49,100 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    slug: "proiettore-cielo-stellato",
-    name: "Lampada Cubo Effetto Onde d'Acqua",
-    price: 34.99,
-    image: proiettoreAsset,
-    gallery: [proiettoreGallery01, proiettoreGallery02, proiettoreGallery03, proiettoreGallery04],
-    category: "Proiettori",
-    tagline: "Proiettore a cubo con effetto onde d'acqua, 16 colori regolabili da telecomando",
+    slug: "occhiali-lettura-anti-luce-blu",
+    name: "Occhiali da Lettura Anti-Luce Blu Senza Montatura",
+    price: 11.99,
+    image: occhialiCover,
+    gallery: [occhialiGallery01, occhialiGallery02, occhialiGallery03],
+    category: "Occhiali",
+    tagline: "Occhiali da lettura ultraleggeri senza montatura con protezione dalla luce blu",
     description:
-      "Lampada a forma di cubo in cristallo acrilico con texture a onde d'acqua: la luce LED alla base crea riflessi dinamici che sembrano acqua in movimento. 16 colori selezionabili tramite telecomando incluso, con dimmer a regolazione continua da 10% a 100% per adattare l'atmosfera a ogni momento della giornata. Design elegante adatto a comodino, scrivania o soggiorno.",
+      "Occhiali da lettura quadrati senza montatura, ultraleggeri e pensati per chi passa molte ore davanti a PC, smartphone e libri. Le lenti anti-luce blu aiutano a ridurre l'affaticamento degli occhi, mentre la struttura minimal con aste in metallo li rende comodi da indossare tutto il giorno. Adatti a uomo e donna, disponibili in finitura oro o argento.",
     specs: [
-      "16 colori selezionabili tramite telecomando incluso",
-      "Dimmer a regolazione continua, luminosità dal 10% al 100%",
-      "Texture 'onde d'acqua', effetto tridimensionale",
-      "Design elegante da comodino o scrivania",
-      "Dimensioni: 9,5 x 11 x 11 cm",
-    ],
-    badge: "Novità",
-    variantLabel: "Modello",
-    variants: [
-      {
-        id: "cubo-cristallo-rgb",
-        label: "Cubo RGB 16 colori",
-        price: 34.99,
-        oldPrice: 42.99,
-        note: "Risparmi 8,00 €",
-        image: proiettoreVar3pz,
-      },
-    ],
-  },
-  {
-    slug: "cavo-dati-4-in-1-portachiavi",
-    name: "Cavo Dati 4 in 1 con Display Digitale",
-    price: 9.99,
-    image: cavoCover,
-    video: "/videos/cavo-dati-4-in-1.mp4",
-    gallery: [cavoGallery01, cavoGallery02, cavoGallery03, cavoGallery04],
-    category: "Cavi",
-    tagline: "Cavo 4 in 1 a portachiavi con display digitale, ricarica rapida fino a 65W",
-    description:
-      "Cavo dati 4 in 1 compatto in formato portachiavi: lo porti sempre con te e ricarichi qualsiasi dispositivo, dallo smartphone al tablet fino al portatile. Ricarica rapida fino a 65W (fino a 27W per iPhone), trasferimento dati, display digitale che mostra la potenza di ricarica in tempo reale e treccia in nylon resistente. Include una porta USB-C femmina integrata per riporre il connettore in modo sicuro.",
-    specs: [
-      "4 in 1: più connettori in un solo cavo",
-      "Ricarica rapida 65W + 27W",
-      "Ricarica e trasferimento dati",
-      "Display digitale con indicazione della potenza",
-      "Treccia in nylon resistente, formato portachiavi",
-      "Porta USB-C femmina integrata per uno stoccaggio sicuro",
+      "Lenti anti-luce blu per uso prolungato davanti agli schermi",
+      "Design senza montatura, ultraleggero",
+      "Forma quadrata, unisex",
+      "Aste e naselli in metallo",
+      "Finiture disponibili: oro e argento",
     ],
     badge: "Novità",
     variantLabel: "Colore",
     variants: [
-      { id: "nero", label: "Nero", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarNero },
-      { id: "blu", label: "Blu", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarBlu },
-      { id: "verde", label: "Verde", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarVerde },
-      { id: "viola", label: "Viola", price: 9.99, oldPrice: 16.39, note: "Risparmi 6,40 €", image: cavoVarViola },
+      {
+        id: "oro",
+        label: "Oro",
+        price: 11.99,
+        oldPrice: 19.99,
+        note: "Risparmi 8,00 €",
+        image: occhialiCover,
+      },
+      {
+        id: "argento",
+        label: "Argento",
+        price: 11.99,
+        oldPrice: 19.99,
+        note: "Risparmi 8,00 €",
+        image: occhialiVarArgento,
+      },
     ],
   },
   {
-    slug: "cubo-led-infinity-tunnel",
-    name: "Cubo LED Infinity Effetto Tunnel 4D",
-    price:54.99,
-    image: cuboLedCover,
-    gallery: [cuboLedGallery01, cuboLedGallery02, cuboLedGallery03, cuboLedGallery04],
-    category: "Cubi LED",
-    tagline: "Cubo luminoso con effetto tunnel infinito 4D, disponibile assemblato o in kit fai-da-te",
+    slug: "spray-orale-fresco-frutta",
+    name: "Spray Orale Fresco al Gusto di Frutta",
+    price: 19.99,
+    image: sprayCover,
+    gallery: [sprayGallery01, sprayGallery02, sprayGallery03],
+    category: "Cura della persona",
+    tagline: "5 spray tascabili per un alito fresco in ogni momento: litchi, pesca, uva, anguria, arancia",
     description:
-      "Cubo decorativo con struttura a LED che crea un affascinante effetto tunnel infinito, ideale come lampada d'atmosfera per comodino, scrivania o postazione gaming. Disponibile già assemblato e pronto all'uso, oppure in versione kit fai-da-te per chi ama montare i propri progetti: un'esperienza di assemblaggio semplice e divertente, con tutti i componenti inclusi. Alimentazione tramite USB, luce bianca intensa e design moderno in acrilico trasparente.",
+      "Set di 5 spray orali tascabili da 22 ml, uno per ogni gusto: litchi, pesca, uva, anguria e arancia. Una spruzzata veloce rinfresca l'alito e neutralizza gli odori della bocca, ovunque ti trovi. Il formato compatto sta in tasca, in borsa o nello zaino, perfetto dopo i pasti, prima di un appuntamento o durante la giornata di lavoro.",
     specs: [
-      "Effetto tunnel infinito 4D con struttura a LED",
-      "Alimentazione USB, luce bianca",
-      "Disponibile assemblato o in kit fai-da-te da montare",
-      "Struttura in acrilico trasparente, design moderno",
-      "Ottimo come lampada d'atmosfera da comodino o scrivania",
+      "Confezione da 5 spray, uno per gusto",
+      "Gusti: litchi, pesca, uva, anguria, arancia",
+      "22 ml per flacone",
+      "Formato tascabile, ideale da portare sempre con sé",
+      "Azione rinfrescante istantanea per l'alito",
     ],
     badge: "Novità",
-    variantLabel: "Versione",
+    variantLabel: "Confezione",
     variants: [
       {
-        id: "assemblato",
-        label: "Assemblato",
-        price: 54.99,
-        oldPrice: 79.99,
-        note: "Risparmi 25,00 €",
-        image: cuboLedVarAssemblato,
-        video: "/videos/cubo-led-infinity-tunnel.mp4",
+        id: "5pz",
+        label: "5pz",
+        price: 19.99,
+        oldPrice: 29.99,
+        note: "Risparmi 10,00 €",
+        image: sprayCover,
       },
+    ],
+  },
+  {
+    slug: "dentifricio-sbiancante-viola",
+    name: "Dentifricio Sbiancante Viola EELHOE",
+    price: 11.99,
+    image: dentifricioCover,
+    gallery: [dentifricioGallery01, dentifricioGallery02, dentifricioGallery03],
+    category: "Cura della persona",
+    tagline: "Gel sbiancante viola da 30 ml per denti più luminosi e alito fresco",
+    description:
+      "Dentifricio in gel sbiancante dalla formula viola, ispirato ai prodotti di bellezza coreani per la cura dei denti. Aiuta a rimuovere le macchie superficiali e a ridare luminosità al sorriso, lasciando una sensazione di freschezza. Il flacone con erogatore da 30 ml è pratico da usare e comodo da portare con sé. I risultati possono variare da persona a persona.",
+    specs: [
+      "Formula in gel viola per l'igiene e la cura dei denti",
+      "Aiuta a rimuovere le macchie superficiali",
+      "Lascia l'alito fresco",
+      "Flacone con erogatore da 30 ml",
+      "Ingredienti principali: acqua, niacinamide, fitato di sodio, xilitolo",
+    ],
+    badge: "Novità",
+    variantLabel: "Confezione",
+    variants: [
       {
-        id: "kit-fai-da-te",
-        label: "Kit fai-da-te",
-        price: 34.99,
-        oldPrice: 54.99,
-        note: "Risparmi 20,00 €",
-        image: cuboLedVarKit,
-        video: "/videos/cubo-led-kit-fai-da-te.mp4",
+        id: "1pz",
+        label: "1 pz",
+        price: 11.99,
+        oldPrice: 19.99,
+        note: "Risparmi 8,00 €",
+        image: dentifricioCover,
       },
     ],
   },

@@ -422,7 +422,7 @@ function MobileMenuDrawer({ onClose }: { onClose: () => void }) {
           pitstorechat@gmail.com
         </a>
         <p className="mt-1 text-xs text-muted-foreground">
-          Lampade da comodino disegnate con cura, per le tue serate.
+          Idee smart e prodotti curiosi a piccoli prezzi.
         </p>
       </div>
     </div>,
@@ -437,7 +437,7 @@ export function SiteHeader() {
   const [accountOpen, setAccountOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-background">
+    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur-md">
       <div className="container-page flex h-24 items-center justify-between md:h-28">
         <Link to="/" className="flex items-center" aria-label="PiT Store">
           <img

@@ -69,7 +69,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
       .filter(Boolean) as CartItem[];
 
     const subtotal = items.reduce((sum, i) => sum + i.unitPrice * i.qty, 0);
-    const shipping = subtotal === 0 || subtotal > 40 ? 0 : 1.99;
+    const shipping = subtotal === 0 || subtotal >= 25 ? 0 : 2.99;
 
     return {
       lines,

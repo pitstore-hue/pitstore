@@ -471,7 +471,7 @@ function Checkout() {
     return (
       <div className="container-page py-24 text-center">
         <h1 className="text-3xl">Il carrello è vuoto</h1>
-        <p className="mt-2 text-muted-foreground">Aggiungi una lampada per procedere.</p>
+        <p className="mt-2 text-muted-foreground">Aggiungi un prodotto per procedere.</p>
         <Link to="/catalogo" className="btn-base btn-primary mt-6">
           Vai al catalogo
         </Link>
@@ -539,7 +539,7 @@ function Checkout() {
               price: Math.round(i.unitPrice * 100), // in centesimi
               quantity: i.qty,
             })),
-            // La spedizione (1,99 € sotto i 40 €) va inviata a Stripe come riga a parte,
+            // La spedizione (2,99 € sotto i 25 €) va inviata a Stripe come riga a parte,
             // altrimenti il cliente paga meno del totale mostrato nel checkout.
             ...(shipping > 0
               ? [{ name: "Spedizione", price: Math.round(shipping * 100), quantity: 1 }]
