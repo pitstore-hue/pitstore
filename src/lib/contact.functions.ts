@@ -10,7 +10,7 @@ const contactSchema = z.object({
 export type ContactInput = z.input<typeof contactSchema>;
 
 export const sendContactMessage = createServerFn({ method: "POST" })
-  .inputValidator((data: unknown) => contactSchema.parse(data))
+  .validator((data: unknown) => contactSchema.parse(data))
   .handler(async ({ data }) => {
     const { sendContactEmail } = await import("./order-email.server");
     await sendContactEmail(data);

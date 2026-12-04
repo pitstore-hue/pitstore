@@ -62,7 +62,7 @@ const orderSchema = z
 export type OrderInput = z.input<typeof orderSchema>;
 
 export const createOrder = createServerFn({ method: "POST" })
-  .inputValidator((data: unknown) => orderSchema.parse(data))
+  .validator((data: unknown) => orderSchema.parse(data))
   .handler(async ({ data }) => {
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
     const { data: numero, error: seqError } = await supabaseAdmin.rpc("next_order_number");
