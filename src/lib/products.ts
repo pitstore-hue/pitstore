@@ -2,7 +2,6 @@ import occhialiCover from "@/assets/occhiali-cover.png";
 import occhialiVarArgento from "@/assets/occhiali-var-argento.png";
 import occhialiGallery01 from "@/assets/occhiali-gallery-01.png";
 import occhialiGallery02 from "@/assets/occhiali-gallery-02.png";
-import occhialiGallery03 from "@/assets/occhiali-gallery-03.png";
 
 import sprayCover from "@/assets/spray-orale-cover.png";
 import sprayGallery01 from "@/assets/spray-orale-gallery-01.png";
@@ -53,7 +52,7 @@ export const products: Product[] = [
     name: "Occhiali da Lettura Anti-Luce Blu Senza Montatura",
     price: 11.99,
     image: occhialiCover,
-    gallery: [occhialiGallery01, occhialiGallery02, occhialiGallery03],
+    gallery: [occhialiGallery01, occhialiGallery02, occhialiVarArgento],
     category: "Occhiali",
     tagline: "Occhiali da lettura ultraleggeri senza montatura con protezione dalla luce blu",
     description:

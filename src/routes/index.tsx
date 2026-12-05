@@ -38,7 +38,7 @@ const reasons = [
   {
     icon: Truck,
     title: "Arrivano a casa tua",
-    text: "Consegna a domicilio con data stimata sempre indicata nella scheda.",
+    text: "Consegna a domicilio con data stimata di circa 7 giorni.",
   },
 ];
 
