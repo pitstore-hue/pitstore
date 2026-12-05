@@ -437,13 +437,13 @@ export function SiteHeader() {
   const [accountOpen, setAccountOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur-md">
-      <div className="container-page flex h-24 items-center justify-between md:h-28">
+    <header className="sticky top-0 z-40 border-b border-white/20 bg-brand shadow-[0_10px_30px_-18px_rgba(224,40,125,0.6)]">
+      <div className="container-page flex h-20 items-center justify-between md:h-24">
         <Link to="/" className="flex items-center" aria-label="PiT Store">
           <img
             src={logo}
             alt="PiT Store"
-            className="h-16 w-16 object-contain md:h-20 md:w-20"
+            className="h-14 w-14 rounded-full object-contain md:h-16 md:w-16"
           />
         </Link>
 
@@ -452,8 +452,8 @@ export function SiteHeader() {
             <Link
               key={n.to}
               to={n.to}
-              activeProps={{ className: "text-primary" }}
-              inactiveProps={{ className: "text-muted-foreground hover:text-foreground" }}
+              activeProps={{ className: "font-bold text-white underline decoration-2 underline-offset-8" }}
+              inactiveProps={{ className: "text-white/80 hover:text-white" }}
               activeOptions={{ exact: n.to === "/" }}
               className="transition-colors"
             >
@@ -466,18 +466,18 @@ export function SiteHeader() {
           <button
             aria-label="Cerca"
             onClick={() => setSearchOpen(true)}
-            className="rounded-full border border-border p-2 transition-colors hover:bg-secondary"
+            className="rounded-full border border-white/50 p-2 text-white transition-colors hover:bg-white/15 md:border-2 md:border-white"
           >
-            <Search className="size-4" />
+            <Search className="size-4 md:stroke-[2.75]" />
           </button>
 
           <div className="relative">
             <button
               aria-label="Accedi"
               onClick={() => setAccountOpen((v) => !v)}
-              className="rounded-full border border-border p-2 transition-colors hover:bg-secondary"
+              className="rounded-full border border-white/50 p-2 text-white transition-colors hover:bg-white/15 md:border-2 md:border-white"
             >
-              <User className="size-4" />
+              <User className="size-4 md:stroke-[2.75]" />
             </button>
             {accountOpen && <AccountDropdown onClose={() => setAccountOpen(false)} />}
           </div>
@@ -485,11 +485,11 @@ export function SiteHeader() {
           <button
             aria-label="Apri carrello"
             onClick={() => setOpen(true)}
-            className="relative rounded-full border border-border p-2 transition-colors hover:bg-secondary"
+            className="relative rounded-full border border-white/50 p-2 text-white transition-colors hover:bg-white/15 md:border-2 md:border-white"
           >
-            <ShoppingBag className="size-4" />
+            <ShoppingBag className="size-4 md:stroke-[2.75]" />
             {count > 0 && (
-              <span className="absolute -right-1 -top-1 grid size-4 place-items-center rounded-full bg-primary text-[10px] font-bold text-primary-foreground">
+              <span className="absolute -right-1 -top-1 grid size-4 place-items-center rounded-full bg-white text-[10px] font-bold text-primary">
                 {count}
               </span>
             )}
@@ -497,7 +497,7 @@ export function SiteHeader() {
           <button
             aria-label="Menu"
             onClick={() => setMobile((v) => !v)}
-            className="rounded-full border border-border p-2 md:hidden"
+            className="rounded-full border border-white/50 p-2 text-white md:hidden"
           >
             {mobile ? <X className="size-4" /> : <Menu className="size-4" />}
           </button>

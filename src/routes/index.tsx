@@ -55,14 +55,14 @@ function Home() {
   return (
     <div>
       {/* HERO */}
-      <section className="relative overflow-hidden">
+      <section className="relative overflow-x-clip">
         <div
           aria-hidden
-          className="pointer-events-none absolute -left-24 top-10 size-72 rounded-full bg-primary/15 blur-3xl"
+          className="pointer-events-none absolute -left-24 top-10 -z-10 size-72 rounded-full bg-primary/15 blur-3xl"
         />
         <div
           aria-hidden
-          className="pointer-events-none absolute -right-20 bottom-0 size-80 rounded-full bg-accent/25 blur-3xl"
+          className="pointer-events-none absolute -bottom-10 -right-20 -z-10 size-80 rounded-full bg-accent/25 blur-3xl"
         />
 
         <div className="container-page relative grid items-center gap-12 py-14 md:grid-cols-2 md:py-24">

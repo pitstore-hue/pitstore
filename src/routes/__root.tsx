@@ -10,6 +10,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import bgNote from "../assets/bg-note.png";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { CartProvider } from "../lib/cart";
 import { CartDrawer } from "../components/cart-drawer";
@@ -138,6 +139,19 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <CartProvider>
+        {/* Decorazione di sfondo fissa: resta ferma mentre la pagina scorre. */}
+        <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+          <img
+            src={bgNote}
+            alt=""
+            className="absolute -right-[32vw] top-1/2 h-[75vh] -translate-y-1/2 -rotate-[30deg] opacity-60 blur-3xl md:-right-[18vw] md:h-[115vh]"
+          />
+          <img
+            src={bgNote}
+            alt=""
+            className="absolute -right-[32vw] top-1/2 h-[75vh] -translate-y-1/2 -rotate-[30deg] opacity-[0.22] drop-shadow-[0_0_30px_rgba(37,244,238,0.5)] md:-right-[18vw] md:h-[115vh]"
+          />
+        </div>
         <div className="flex min-h-screen flex-col">
           <SiteHeader />
           <main className="flex-1">

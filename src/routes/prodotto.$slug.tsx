@@ -107,7 +107,7 @@ function ProductPage() {
               Torna al catalogo
             </Link>
 
-            <div className="group/image relative aspect-square overflow-hidden rounded-3xl border border-border bg-secondary">
+            <div className="group/image relative aspect-square overflow-hidden rounded-3xl border border-border bg-secondary shadow-[var(--shadow-card)]">
               {activeVideo && videoPlaying ? (
                 <video
                   key={activeVideo + (selectedVariant?.id ?? "")}
